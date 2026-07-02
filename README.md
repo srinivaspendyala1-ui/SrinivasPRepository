@@ -1,0 +1,2 @@
+# SrinivasPRepository
+to develop apps
